@@ -1,31 +1,36 @@
-Document Objectives  
+Document Objectives 
 The test strategy includes the purpose of testing, methods for testing new functions, the total time and resources needed for the project, and the testing environment. The project is a platform with services for teaching a foreign language. 
 Project duration is  Jun. 29,2020 – Jul. 27,2020.
+
+***
+
 Test Scope
 The test scope includes all the platform functionality.       Requirements:
-1 start page
-2 easy navigation
-3 demonstration of languages
-4 course catalog 
-5 аvailability of courses, in the drop-down menu courses categories and filtering and sorting by price
-6 рage with ads
-7 the ability to search by language and by people
-8 availability of teachers (viewing CV)
-9 course details with price, description and reviews
-10 personal account
-11 registration by sms confirmation
-12 payment page
-13 ability to choose courses for teachers
-14 the ability to create a description of courses according to a specific template
-15 message
-16 the ability to attract new teachers
-17 course creation page
-18 lecture format (user selectable)
-19 the ability to leave reviews and vote (comment)
+1. start page
+1. easy navigation
+1. demonstration of languages
+1. course catalog 
+1. аvailability of courses, in the drop-down menu courses categories and filtering and sorting by price
+1. рage with ads
+1. the ability to search by language and by people
+1. availability of teachers (viewing CV)
+1. course details with price, description and reviews
+1. personal account
+1. registration by sms confirmation
+1. payment page
+1. ability to choose courses for teachers
+1. the ability to create a description of courses according to a specific template
+1. message
+1. the ability to attract new teachers
+1. course creation page
+1. lecture format (user selectable)
+1. the ability to leave reviews and vote (comment)
+
+***
 
 FAT (Functional Acceptance Test)
 
-	Build Validation is a test suite that is performed on a new build in order to check its stability before the release.
+ 	Build Validation is a test suite that is performed on a new build in order to check its stability before the release.
 	System Testing means testing the system as a whole. All the modules/components are integrated in order to verify if the system works as expected or not. Bug found – retested.
 	E2E testing is usually performed last in the testing process. Viewed the entire cycle of the platform
 Entry criteria: Assembly for specific requirements is completed; 
@@ -33,6 +38,8 @@ The internal testing environment is configured and working;
 80% or more user stories have already been released
 Exit criteria: All system tests were performed; 
 No High priority bug, and no more than 1 Medium and 3 Low
+
+***
 
 UAT (User Acceptance Testing)
 
@@ -42,6 +49,8 @@ A plan and methodology for acceptance testing have been developed;
 Detailed test scripts developed
 Exit criteria: No High and Medium priority bug and no more than 3 Low;
 
+***
+
 Test Suite Lifecycle
 
 o	Not Started - Finding the test case in this state means that it is ready for execution, but hasn’t been executed yet
@@ -49,12 +58,16 @@ o	Passed - Finding a test case in this state means that it is ready for executio
 o	Failure - this state means that for some reason it is impossible to run a test case (usually the cause is a defect that doesn’t allow you to implement a specific user scenario)
 o	Passed with minor defects-this state means that a defect was detected during the execution of the test case, which means that the expected result for at least one step of the test case doesn’t match the actual result
 
+***
+
 Test Tracking and Reporting 
 
 Tickets with test cases and bugs will be created in the GitHub system.
 The QA team takes the job only tickets [QA]
 [DEV] tickets have a status of opening / closing, and the DEV have to close them themselves
 QA creates a test case for the technical task [DEV]
+
+***
 
 Defect Priority Definition
 
