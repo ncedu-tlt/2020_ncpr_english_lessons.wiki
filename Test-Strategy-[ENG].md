@@ -1,1 +1,1 @@
-test
+[TEST STRATEGY [ENG]](https://github.com/ncedu-tlt/2020_ncpr_english_lessons/commit/cfb7a1fb566169127e3e734a219fcbb0c294f545)
