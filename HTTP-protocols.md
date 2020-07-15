@@ -17,7 +17,8 @@
 5. Delete an item
 
 ***
-# Request body (Describes whether or not you need to put something in the request's body; None - nothing is required; Item - requires an item from table)
+# Request body 
+(Describes whether or not you need to put something in the request's body; None - nothing is required; Item - requires an item from table)
 
 ***
 1. None
