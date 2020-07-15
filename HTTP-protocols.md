@@ -1,4 +1,4 @@
-API
+# API
 ***
 1. GET /api/languages
 2. GET /api/languages/{id}
@@ -6,7 +6,7 @@ API
 4. PUT /api/languages
 5. DELETE /api/languages
 ***
-Description
+# Description
 
 ***
 
@@ -17,7 +17,7 @@ Description
 5. Delete an item
 
 ***
-Request body (Describes whether or not you need to put something in the request's body; None - nothing is required; Item - requires an item from table)
+# Request body (Describes whether or not you need to put something in the request's body; None - nothing is required; Item - requires an item from table)
 
 ***
 1. None
@@ -27,7 +27,7 @@ Request body (Describes whether or not you need to put something in the request'
 5. None
 
 ***
-Response body
+# Response body
 
 ***
 1. Array of table items
