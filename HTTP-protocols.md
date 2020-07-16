@@ -18,7 +18,7 @@
 
 ***
 ### Request body 
-(Describes whether or not you need to put something in the request's body; None - nothing is required; Item - requires an item from table)
+(Describes whether or not you need to put something in the request's body; None - nothing is required; Item - requires an item from table)(requires json file in request body)
 
 ***
 1. None
@@ -28,7 +28,7 @@
 5. None
 
 ***
-### Response body
+### Response body (the result is a json file)
 
 ***
 1. Array of table items
