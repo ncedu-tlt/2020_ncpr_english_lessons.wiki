@@ -1,4 +1,4 @@
-Файл: [test strategy eng.docx](https://github.com/ncedu-tlt/2020_ncpr_english_lessons/raw/master/doc/test%20strategy%20eng.docx)
+https://drive.google.com/drive/folders/16Mg5jg2GNqnBUg0CVb8d2mLe1l8Lk2Nj
 
 
 ***
