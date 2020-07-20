@@ -1,4 +1,4 @@
-https://github.com/ncedu-tlt/2020_ncpr_english_lessons/commit/b43a569431bed2c09d5c2ccfb17771a4306f832e
+https://drive.google.com/file/d/11qbDu9ozOZk9QDS6YDWe8BPCZeoZVs_8/view?usp=sharing
 ### Object 
 This document is a test plan for the 2020_ncpr_english_lessons project. It describes what we plan to test and what we don't, what the team needs for successful testing, what quality acceptance criteria we have, and what testing methods and approaches we plan to apply. The project is a platform with services for teaching a foreign language. 
 Project duration is  Jun. 29,2020 – Jul. 27,2020.
