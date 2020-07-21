@@ -4,7 +4,7 @@
 2. GET /api/languages/{id}
 3. POST /api/languages
 4. PUT /api/languages
-5. DELETE /api/languages
+5. DELETE /api/languages/{id}
 ***
 ### Description
 
